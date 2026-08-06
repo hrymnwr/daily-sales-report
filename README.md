@@ -74,8 +74,9 @@ git clone <repo-url>
 cd daily-sales-report
 
 # Create and activate a virtual environment
-python -m venv src/.venv
-source src/.venv/bin/activate
+python -m venv .venv
+source .venv/bin/activate      # on Windows: .venv\Scripts\activate
+pip install -r requirements.txt
 ```
 
 ### Running the Report
